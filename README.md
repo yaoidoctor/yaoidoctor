@@ -21,8 +21,10 @@
   <tr>
     <th>
       𐙚 𓏵𓏵𓏵𓏵𐙚<br>
+      <br>
       sp 6w549<br>
       felv infp<br>
+      <br>
 </th>
 </tr>
 </table>
@@ -34,12 +36,14 @@
   <table>
   <tr>
     <th>
+      <br>
       they/any , iwec if -13/17+<br>
       avoidant + slow reply, may often offtab<br>
-      𐙚 𓏵𓏵𓏵𓏵𐙚<br>
+      ····································<br>
       socially awkward, might sound dry-ish<br>
       i dont intend to be mean abt it *sweat*<br>
       dont be odd i get weirded out<br>
+      <br>
       
       
 </th>
@@ -53,11 +57,14 @@
 <table>
   <tr>
     <th>
+      <br>
       kemono friends, touhou, omori, z.a.t.o,<br>
       i ♡ your cruddy, gyaruxgyaru, no home,<br>
-      homestuck, madcom, funger, skullgirls,<br>
-      tamen de gushi, r:1999, rwby,<br>
+      band of brothers, saihate station,<br>
+      tamen de gushi, jimoto saiko, lcorp<br>
+      r:1999, rwby, skullgirls, funger,<br>
       + more!<br>
+      <br>
       𐙚 𓏵𓏵𓏵𓏵𐙚
 </th>
 </tr>
