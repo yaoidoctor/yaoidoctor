@@ -7,9 +7,34 @@
 </div>
 
 <div align="center"><details>
-  <summary>1.1</summary> later </details>
+  <summary>typology</summary> 
+<table>
+  <tr>
+    <th>
+      sp/sx 6w549<br>
+      felv infp<br>
+</th>
+</tr>
+</table>
+</details>
 </div>
+
 <div align="center"><details>
-  <summary>1.2</summary> later </details>
+  <summary>fyi ingame</summary>
+  <table>
+  <tr>
+    <th>
+      they/any , iwec if -13/17+<br>
+      avoidant + slow reply, may often offtab<br>
+      𐙚 𓏵𓏵𓏵𓏵𐙚<br>
+      socially awkward, might sound dry-ish<br>
+      i dont intend to be mean abt it *sweat*<br>
+      dont be odd i get weirded out<br>
+      
+      
+</th>
+</tr>
+</table>
+</details>
 </div>
 
