@@ -11,7 +11,7 @@
 <table>
   <tr>
     <th>
-      sp/sx 6w549<br>
+      sp 6w549<br>
       felv infp<br>
 </th>
 </tr>
