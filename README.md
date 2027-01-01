@@ -1,4 +1,3 @@
-<div>
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=314hu3k4bchvrd3i3ae2lqtwyou4&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=314hu3k4bchvrd3i3ae2lqtwyou4&cover_image=true&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=true&bar_color=53b14f&bar_color_cover=true">
@@ -6,6 +5,16 @@
 </p>
 </div>
 
+<div align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Lavishly+Yours&size=30&duration=2555&pause=2600&color=FFFFFF&center=true&vCenter=true&width=435&lines=when+you're+no+longer+around;she+will+feel+your+scent+again" alt="Typing SVG" />
+  </a>
+
+  <div align="center">
+   <a href="https://jagauso.atabook.org/">新book</a>
+  </div>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    
 <div align="center"><details>
   <summary>typology</summary> 
 <table>
