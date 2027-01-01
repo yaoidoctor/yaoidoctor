@@ -32,7 +32,7 @@
       <br>
       they/any , iwec if -13/17+<br>
       avoidant + slow reply, may often offtab<br>
-      ····································<br>
+      <br>
       socially awkward, might sound dry-ish<br>
       i dont intend to be mean abt it *sweat*<br>
       dont be odd i get weirded out<br>
