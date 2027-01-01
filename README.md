@@ -73,6 +73,3 @@
   </a>
 </p>
 </div>
-
-<p align="center">
-   <a href="https://github.com/yyamie75">otterly purrfect!</a>
