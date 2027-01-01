@@ -11,6 +11,7 @@
 <table>
   <tr>
     <th>
+      𐙚 𓏵𓏵𓏵𓏵𐙚<br>
       sp 6w549<br>
       felv infp<br>
 </th>
@@ -38,3 +39,19 @@
 </details>
 </div>
 
+<div align="center"><details>
+  <summary>interests</summary> 
+<table>
+  <tr>
+    <th>
+      kemono friends, touhou, omori, z.a.t.o,<br>
+      i ♡ your cruddy, gyaruxgyaru, no home,<br>
+      homestuck, madcom, funger, skullgirls,<br>
+      tamen de gushi, r:1999, rwby,<br>
+      + more!<br>
+      𐙚 𓏵𓏵𓏵𓏵𐙚
+</th>
+</tr>
+</table>
+</details>
+</div>
